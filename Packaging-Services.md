@@ -1,3 +1,4 @@
+# Packaging Services
 Mobile Center works with both packaged and non-packaged mobile apps. Packaging is an instrumentation method that injects the MC intercept library into the application bundle and also re-signs the app with proper credentials. The advantage of using packaged apps is to provide better object recognition for record/replay as well as additional sensors simulations (photo, fingerprint, etc.).
 
 After you upload an app to Mobile Center, the server automatically attempts to package the app. This provides users with the option of selecting either a packaged app or the original version when running a test. To enable this functionality of automatic app packaging and signing by MC, the administrator needs to set up the packaging and signing services.
