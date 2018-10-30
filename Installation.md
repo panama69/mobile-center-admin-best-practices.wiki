@@ -11,7 +11,7 @@ Mobile Center deployment components are:
 | Component | Function |
 | --- | ---|
 | Mobile Center Server | This is a single web server that can be installed on a physical or virtual environment that:
-                         * mediates between the testing-tool client calls to mobile devices and provides a user interface within the testing tool for recording and running tests on real mobile devices.
+* mediates between the testing-tool client calls to mobile devices and provides a user interface within the testing tool for recording and running tests on real mobile devices.
                          * accepts apps for testing and manages app versions.
                          * provides a user interface (Lab Management console) for administrators to:
                            * manage users
