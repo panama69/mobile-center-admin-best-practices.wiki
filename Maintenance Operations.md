@@ -3,8 +3,13 @@
 ## Mobile Lab Inspection
 | Action | Done | Remarks |
 | :--- | :---: | :--- |
-| Check that all devices are connected to Wi-Fi |  - [ ] | |
-| Browse from several devices to check if the Wi-Fi network is available | - [ ] | |
+| Check that all devices are connected to Wi-Fi |  [ ] | |
+| Browse from several devices to check if the Wi-Fi network is available | [ ] | |
+| Check each physical device for a swollen battery | [ ] | When lithium-ion batteries are overheated, over- charged, or simply reach an old age, it is possible for the inner cells of the battery to emit a flammable electrolyte mixture and cause a swollen battery. |
+| Check that all devices are charging and that the battery level is 100% | [ ] | |
+| Check that device brightness is set to minimum | [ ] | |
+| Check that devices are not locked | [ ] | |
+| Check that no unwanted OS installs were downloaded to the devices (OS upgrades or patches) | [ ] | |
 
 ## Database Maintenance
 PostgreSQL, like any database software, requires that certain tasks be performed regularly to achieve optimum performance.
