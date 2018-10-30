@@ -1,6 +1,9 @@
 # Maintenance Operations
 
 ## Mobile Lab Inspection
+Due to nature of the setup, there is a need to perform periodical physical inspection in the mobile lab. The purpose of that inspection is to review the current setup and assure that there is no damage that can impact the system.
+Example of an inspection checklist:
+
 | Action | Done | Remarks |
 | :--- | :---: | :--- |
 | Check that all devices are connected to Wi-Fi |  [ ] | |
