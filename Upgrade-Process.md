@@ -22,5 +22,8 @@ version). You can always run the standalone application upgrader tool afterwards
 * Perform a devices reconnect (Connector page and verify devices availability
 * Perform end2end verification of the device usage flow
 * Run Mobile Apps upgrade (this can take some time, depends on amount of the apps)
+
 Note: If no iOS packaging service is used, perform a manual re-sign of new iOS agents and distribute it to the connectors.
 In case of any failure in the upgrade process, please verify the installation/upgrade log.
+
+[Next](panama69/mobile-center-admin-best-practices/wiki/Packaging-Services)
