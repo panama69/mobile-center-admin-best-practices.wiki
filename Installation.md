@@ -1,1 +1,1 @@
-![](/images/16-Device-USB-Charging-Station-Cabinet.png)
+![](/panama69/mobile-center-admin-best-practices/wiki/images/16-Device-USB-Charging-Station-Cabinet.png)
