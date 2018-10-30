@@ -16,4 +16,4 @@ executed via REST API. It can be used in scripting for monitoring purposes.
 * Embedded statistics reporting engine: The MC Server aggregates statistics from the
 connector and exposes them via the statsD daemon or Prometheus reporter. Mobile Center Log files are located in the /log folder.
 
-[Next](panama69/mobile-center-admin-best-practices/wiki/Upgrade-Process)
+[Next](Upgrade-Process)
