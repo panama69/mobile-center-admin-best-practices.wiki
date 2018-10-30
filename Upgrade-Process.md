@@ -26,4 +26,4 @@ version). You can always run the standalone application upgrader tool afterwards
 Note: If no iOS packaging service is used, perform a manual re-sign of new iOS agents and distribute it to the connectors.
 In case of any failure in the upgrade process, please verify the installation/upgrade log.
 
-[Next](panama69/mobile-center-admin-best-practices/wiki/Packaging-Services)
+[Next](Packaging-Services)
