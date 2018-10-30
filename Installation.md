@@ -1,0 +1,1 @@
+![](/images/16-Device-USB-Charging-Station-Cabinet.png)
